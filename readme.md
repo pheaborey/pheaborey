@@ -7,8 +7,7 @@
 *Bridging full-stack web & desktop software development, AI-accelerated engineering workflows, and enterprise IT & CCTV infrastructure in Phnom Penh, Cambodia.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-pheaborey-181717?style=for-the-badge&logo=github)](https://github.com/pheaborey)
-[![Portfolio](https://img.shields.io/badge/Portfolio-pheaborey.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pheaborey.github.io)
-[![Telegram](https://img.shields.io/badge/Telegram-+855_69_563_236-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+85569563236)
+[![Telegram](https://img.shields.io/badge/Telegram-+855_69_563_236-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/boreyphea)
 [![Email](https://img.shields.io/badge/Email-pheaborey61@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pheaborey61@gmail.com)
 
 </div>
