@@ -28,7 +28,9 @@
 
 | Project | Category | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| **[BMS (Business Management System)](https://github.com/pheaborey/BMS)** | `Web & Full-Stack` | Full-stack business operations platform for inventory, sales, and workflow management deployed with serverless PostgreSQL. | `TanStack Start` `FastAPI` `PostgreSQL (Neon)` `Vercel` |
+| **[BMS (Business Management System)](https://github.com/pheaborey/borey-bms)** | `Web & Full-Stack` | Full-stack business operations platform for inventory, sales, and workflow management deployed with serverless PostgreSQL. | `TanStack Start` `FastAPI` `PostgreSQL (Neon)` `Vercel` |
+| **Borey Technology 2 Portal** | `Web & Full-Stack` | Commercial storefront featuring IT hardware & CCTV catalogs, interactive live software demos, customer auth, and guest checkout. | `React` `TypeScript` `Tailwind CSS` |
+| **[BoreyMPOS (Mobile Point of Sale)](https://github.com/pheaborey/BoreyMPOS)** | `Full-Stack` | Android IOS and Desktop Full-stack business operations platform for inventory, sales, and workflow management deployed with serverless PostgreSQL. | `TanStack Start` `FastAPI` `PostgreSQL (Neon)` `Vercel` |
 | **Borey Technology 2 Portal** | `Web & Full-Stack` | Commercial storefront featuring IT hardware & CCTV catalogs, interactive live software demos, customer auth, and guest checkout. | `React` `TypeScript` `Tailwind CSS` |
 | **BoreyPOS** | `Desktop & POS` | Custom Windows desktop Point-of-Sale software featuring custom rounded UI controls, real-time inventory tracking, and ESC/POS receipt printing. | `C#` `.NET` `Windows Forms` |
 | **Telegram Mini App Storefront** | `Web & Mobile` | Mobile-first responsive e-commerce mini-app embedded inside Telegram with full trilingual localization (**Khmer, English, Chinese**). | `Telegram WebApp API` `JavaScript` `i18n` |
