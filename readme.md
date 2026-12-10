@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Phea Borey (ភារ បូរី) 👋
+# Hi there, I'm Phea Borey (ភា បូរ៉ី) 👋
 
 ### **Software Developer & IT Solutions Architect | Founder at [Borey Technology 2](https://github.com/pheaborey)**
 
